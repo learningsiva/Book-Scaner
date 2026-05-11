@@ -1,0 +1,1 @@
+D:\Unity Projects\OCR with google ML KIT\Library\Bee\artifacts\Android\il2cppOutput\cpp
